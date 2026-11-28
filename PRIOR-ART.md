@@ -11,3 +11,11 @@ Exchange threads on consecutive totients. No earlier proof of the exact equivale
 composite x) was found on OEIS, arXiv, MathOverflow, Math Stack Exchange or through web-indexed zbMATH queries; direct
 zbMATH search was not available, so the search is not exhaustive.
 
+## Search of 29 November 2026 (the guide, just before submission)
+
+The live entry (`https://oeis.org/search?q=id:A092506&fmt=text`, revision #90 of 26 Oct 2026) still carries Cloitre's
+comment as a conjecture and no proof. Two web searches ("phi(x)+phi(x-1)" / "phi(n)+phi(n-1)" with floor((3x-2)/2),
+Fermat primes, Cloitre, A092506; and "Euler totient consecutive integers sum phi(n)+phi(n-1) equals floor(3n/2)
+characterization Fermat primes") returned A171271 (the prime case phi(p) = 2 phi(p-1)), A067799 and papers on other
+totient equations (arXiv:2110.05401, arXiv:2508.05698); none states or proves this equivalence. Not searched: MathSciNet,
+zbMATH.

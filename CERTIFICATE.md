@@ -36,6 +36,12 @@ m + m/2, with equality exactly when both bounds are equalities. x = 2 gives 2 = 
 implies n is a power of 2) is standard and not needed for the equivalence. Verdict: the proof is correct and complete.
 The guide also replayed the agent's independent program (above).
 
+29 November 2026, before submission (the guide, a later thread, on the lab's server, Ubuntu 24.04, Python 3.12, g++ 13):
+`proof.md` read again and each step redone by hand (even x >= 4: the sum is at most 3x/2 - 2; odd x: equality in both
+bounds); `python3 programs/producer.py`, `python3 verification/check.py` and `./independent 50000000` rerun with the
+results recorded above; and a check written anew from the statement (totients by sieve, compared with gcd counts up to
+400; all x from 2 to 20000): solutions 2, 3, 5, 17, 257, equal to the primes x with x - 1 a power of 2.
+
 ## Verdict
 
 complete — the universal claim is proved by an elementary argument read independently by the guide and by a separate
