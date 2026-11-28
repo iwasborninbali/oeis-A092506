@@ -1,4 +1,4 @@
-# OEIS A092506: totient equation (not yet submitted)
+# OEIS A092506: proof of Cloitre's conjecture on the totient equation
 
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 28 Nov 2026).
