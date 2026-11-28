@@ -1,7 +1,7 @@
 # OEIS A092506: totient equation (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 15 Nov 2026).
+**OEIS status: not submitted** (lab registry, 28 Nov 2026).
 
 - [A092506](https://oeis.org/A092506), Cloitre's conjecture proved (iff x = 2 or a Fermat prime): **verified** (2026-11-15: certificate complete: guide's proof reading, independent referee and C++ check to 5e7, prior-art search (15 Nov 2026)). Certificate: complete.
 
