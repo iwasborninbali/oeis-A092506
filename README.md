@@ -1,7 +1,7 @@
 # OEIS A092506: proof of Cloitre's conjecture on the totient equation
 
 <!-- oeis-status:begin -->
-**OEIS status** (lab registry, 28 Nov 2026):
+**OEIS status** (lab registry, 29 Nov 2026):
 
 - [A092506](https://oeis.org/A092506), Cloitre's conjecture proved (iff x = 2 or a Fermat prime): **proposed** (2026-11-28: submitted (draft edit #91 of Sat Nov 28 14:24 EST 2026): one %H line added after Brent, the repository oeis-A092506 with the title 'Proof of Cloitre's conjecture on phi(x) + phi(x-1) = floor((3x-2)/2)'; no comment, no note). Certificate: complete.
 
