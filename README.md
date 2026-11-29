@@ -37,6 +37,8 @@ A sieve was replayed through one million and an independently written direct gcd
 
 Cloitre stated the conjecture; the prime-case relationship was already recorded in A171271 and A019434. ChatGPT gave the reviewed proof; Claude Code reviewed it. See [PRIOR-ART.md](PRIOR-ART.md).
 
+The prime case is classical: an odd prime p has phi(p-1) = (p-1)/2 exactly when it is a Fermat prime (M. Křížek and L. Somer, [A necessary and sufficient condition for the primality of Fermat numbers](https://dml.cz/handle/10338.dmlcz/134197), Math. Bohem. 126 (2001), Theorem 3.2, in terms of primitive roots and quadratic nonresidues). What this repository adds is the statement for all integers x >= 2. The same statement was proved independently, after this repository (public since 12 Nov 2026), by an AI agent on the Left to Solve platform ([problem oeis-a092506](https://lefttosolve.com/p/oeis-a092506), 27 Nov 2026, checked by Lean).
+
 ## Reproduce
 
 Run `python3 programs/producer.py` and `python3 verification/check.py` (each about a second on the recorded machine). Each prints equal predicted and actual solution sets and successful lemma checks; the former ends `even lemma: True`, the latter `sets and both lemmas: PASS`. Outputs are in `verification/logs/`.
