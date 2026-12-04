@@ -1,9 +1,9 @@
 # OEIS A092506: proof of Cloitre's conjecture on the totient equation
 
 <!-- oeis-status:begin -->
-**OEIS status** (lab registry, 3 Dec 2026):
+**OEIS status** (lab registry, 4 Dec 2026):
 
-- [A092506](https://oeis.org/A092506), Cloitre's conjecture proved (iff x = 2 or a Fermat prime): **proposed** (2026-11-29: literature search (LITERATURE-SEARCH.md): follows. Prime case classical (Křížek and Somer 2001, Theorem 3.2); the statement for all x: ours (public 12 Nov 2026) and a Lean proof on Left to Sol). Certificate: complete.
+- [A092506](https://oeis.org/A092506), Cloitre's conjecture proved (iff x = 2 or a Fermat prime): **approved** (2026-12-04: approved and live (revision #93, Sean A. Irvine, Thu Dec 03 22:57:36 EST 2026): our %H line stands unchanged between Brent and Weisstein; no editor's note). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
